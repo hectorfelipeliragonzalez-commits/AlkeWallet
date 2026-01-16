@@ -1,0 +1,139 @@
+/* ===========================
+   ESTILOS GENERALES (GLOBAL)
+=========================== */
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.container {
+    animation: fadeIn 0.8s ease-in;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 600;
+}
+
+button {
+    border-radius: 8px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ===========================
+   INDEX
+=========================== */
+
+body.index {
+    background: linear-gradient(135deg, #ff7373, #fdeaea);
+}
+
+.index h1 {
+    color: #c1121f;
+}
+
+.index button {
+    font-weight: 600;
+}
+
+
+/* ===========================
+   LOGIN
+=========================== */
+body.login {
+    background: linear-gradient(135deg, #ff7373, #fdeaea);
+}
+
+body.login h1 {
+    color: #d81d1d;
+}
+
+
+/* ===========================
+   REGISTER
+=========================== */
+
+body.register {
+    background: linear-gradient(135deg, #ff7373, #fdeaea);
+}
+body.register h1 {
+    color: #c1121f;
+}
+
+
+/* ===========================
+   MENÚ PRINCIPAL
+=========================== */
+body.menu {
+    background: linear-gradient(90deg, #ff9595, #ffd3d3);
+}
+body.menu header {
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body.menu header h1 {
+    color: #000000;
+}
+
+h2 {
+    color: #000000;
+}
+
+body.menu button {
+    font-weight: 600;
+}
+
+
+/* ===========================
+   DEPÓSITOS
+=========================== */
+
+body.depositos h1 {
+    color: #198754; 
+}
+body.depositos {
+    background: linear-gradient(135deg, #a8e6cf, #ffffff);
+}
+
+
+/* ===========================
+   TRANSFERENCIAS
+=========================== */
+body.transferencias {
+    background: linear-gradient(135deg, #90baf8, #ffffff);
+}   
+
+body.transferencias h1 {
+    color: #0d6efd; /* azul */
+}
+
+
+/* ===========================
+   MOVIMIENTOS
+=========================== */
+body.movimientos {
+    background: linear-gradient(135deg, #000000, #7e7e7e);
+}
+
+body.movimientos h1 {
+    color: #000000; /* morado */
+}
+
+body.movimientos .list-group-item {
+    font-size: 0.95rem;
+}
